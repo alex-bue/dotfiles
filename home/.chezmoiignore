@@ -2,12 +2,6 @@
 .config/tmux
 {{- end }}
 
-{{- $guiApps := default (list) (index . "guiApps") }}
-{{- if or (ne .chezmoi.os "darwin") (not (has "aerospace" $guiApps)) }}
+{{- if ne .chezmoi.os "darwin" }}
 .config/aerospace
-{{- end }}
-{{- range $app := list "ghostty" "wezterm" }}
-{{- if not (has $app $guiApps) }}
-.config/{{ $app }}
-{{- end }}
 {{- end }}
