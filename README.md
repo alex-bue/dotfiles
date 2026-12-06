@@ -10,10 +10,15 @@ sh -c "$(curl -fsSL https://chezmoi.io/get)" -- \
 If Chezmoi is already installed, run `chezmoi init --apply alex-bue`. On an
 existing setup, omit `--apply` to review `chezmoi diff` before `chezmoi apply`.
 
-Choose your Git name and email when prompted, then open a new shell. Run
-`chezmoi update` to pull and apply updates.
+Choose your Git name and email when prompted, then open a new shell.
 
-## GUI app configs
+## Everyday commands
 
-Chezmoi applies the Ghostty and WezTerm configs on every machine. The AeroSpace
-config applies only on macOS. Install the apps you use separately.
+| Command | Use it to |
+| --- | --- |
+| `chezmoi diff` | Preview what would change in your home directory. |
+| `chezmoi apply` | Apply changes from your local dotfiles repo. |
+| `chezmoi edit ~/.zshrc` | Edit the source for a managed file. |
+| `chezmoi add ~/.config/example/config.toml` | Start tracking a file that already exists. |
+| `chezmoi update` | Pull remote changes and apply them. |
+| `chezmoi cd` | Open a shell in the dotfiles repo. |
