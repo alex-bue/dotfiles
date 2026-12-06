@@ -12,6 +12,7 @@ cache="${XDG_CACHE_HOME:-$HOME/.cache}/zsh"
 command mkdir -p "$cache"
 compinit -d "$cache/zcompdump"
 unset cache
+zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}'
 
 plugins="${XDG_CONFIG_HOME:-$HOME/.config}/zsh/plugins"
 if command -v fzf >/dev/null; then
