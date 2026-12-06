@@ -17,4 +17,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Bootstrap and reapply in a disposable home
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: sh tests/bootstrap.sh

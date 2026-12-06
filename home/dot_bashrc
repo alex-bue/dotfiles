@@ -3,6 +3,8 @@ case $- in
   *) return ;;
 esac
 
+bind 'set completion-ignore-case on'
+
 source "$HOME/.config/shell/env.sh"
 shell_tools_init bash
 source "$HOME/.config/shell/aliases.sh"
