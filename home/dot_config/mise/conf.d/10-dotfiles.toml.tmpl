@@ -1,7 +1,14 @@
 # User-space binaries only.
 [tools]
+"aqua:openai/codex" = "latest"
+"aqua:earendil-works/pi" = "latest"
+"github:anomalyco/opencode" = "latest"
 "aqua:direnv/direnv" = "latest"
-"aqua:eza-community/eza" = { version = "latest", os = ["linux"] }
+{{- if eq .chezmoi.os "darwin" }}
+"vfox:jdx/vfox-eza" = "latest"
+{{- else }}
+"aqua:eza-community/eza" = "latest"
+{{- end }}
 "aqua:sharkdp/fd" = "latest"
 "aqua:junegunn/fzf" = "latest"
 "aqua:cli/cli" = "latest"
