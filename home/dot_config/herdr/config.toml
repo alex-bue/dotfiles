@@ -3,6 +3,12 @@ onboarding = false
 [theme]
 name = "terminal"
 
+[theme.custom]
+# Everforest maps ANSI bright black to a light gray.
+surface0 = "#2e383c"
+surface1 = "#374145"
+surface_dim = "#2e383c"
+
 [keys]
 prefix = "ctrl+space"
 navigate_workspace_up = "k"
