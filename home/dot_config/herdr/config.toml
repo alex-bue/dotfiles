@@ -5,6 +5,8 @@ name = "terminal"
 
 [theme.custom]
 # Everforest maps ANSI bright black to a light gray.
+active_row_bg = "#414b50"
+selection_bg = "#495156"
 surface0 = "#2e383c"
 surface1 = "#374145"
 surface_dim = "#2e383c"
