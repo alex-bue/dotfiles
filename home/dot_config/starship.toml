@@ -3,24 +3,98 @@
 
 # Sets user-defined palette
 # Palettes must be defined _after_ this line
-palette = "catppuccin_frappe"
+palette = "everforest_dark_hard"
 
 # Starship modules
 [character]
-# Note the use of Catppuccin color 'peach'
-success_symbol = "[[󰄛](green) ❯](peach)"
-error_symbol = "[[󰄛](red) ❯](peach)"
-vimcmd_symbol = "[󰄛 ❮](subtext1)" # For use with zsh-vi-mode
+success_symbol = "[[󰄛](green) ❯](prompt_chevron)"
+error_symbol = "[[󰄛](red) ❯](prompt_chevron)"
+vimcmd_symbol = "[󰄛 ❮](prompt_vim)" # For use with zsh-vi-mode
 
 [git_branch]
-style = "bold mauve"
+style = "bold prompt_branch"
 
 [directory]
 truncation_length = 4
-style = "bold lavender"
+style = "bold prompt_directory"
 
+# Every palette defines the prompt_* colors used above.
 # Palette definitions
+# https://github.com/sainnhe/everforest/blob/master/palette.md
+[palettes.everforest_dark_hard]
+prompt_chevron = "#e69875"
+prompt_vim = "#9da9a0"
+prompt_branch = "#d699b6"
+prompt_directory = "#7fbbb3"
+
+bg_dim = "#1e2326"
+bg0 = "#272e33"
+bg1 = "#2e383c"
+bg2 = "#374145"
+bg3 = "#414b50"
+bg4 = "#495156"
+bg5 = "#4f5b58"
+bg_visual = "#4c3743"
+bg_red = "#493b40"
+bg_yellow = "#45443c"
+bg_green = "#3c4841"
+bg_blue = "#384b55"
+bg_purple = "#463f48"
+fg = "#d3c6aa"
+red = "#e67e80"
+orange = "#e69875"
+yellow = "#dbbc7f"
+green = "#a7c080"
+aqua = "#83c092"
+blue = "#7fbbb3"
+purple = "#d699b6"
+grey0 = "#7a8478"
+grey1 = "#859289"
+grey2 = "#9da9a0"
+statusline1 = "#a7c080"
+statusline2 = "#d3c6aa"
+statusline3 = "#e67e80"
+
+[palettes.everforest_dark_medium]
+prompt_chevron = "#e69875"
+prompt_vim = "#9da9a0"
+prompt_branch = "#d699b6"
+prompt_directory = "#7fbbb3"
+
+bg_dim = "#232a2e"
+bg0 = "#2d353b"
+bg1 = "#343f44"
+bg2 = "#3d484d"
+bg3 = "#475258"
+bg4 = "#4f585e"
+bg5 = "#56635f"
+bg_visual = "#543a48"
+bg_red = "#514045"
+bg_yellow = "#4d4c43"
+bg_green = "#425047"
+bg_blue = "#3a515d"
+bg_purple = "#4a444e"
+fg = "#d3c6aa"
+red = "#e67e80"
+orange = "#e69875"
+yellow = "#dbbc7f"
+green = "#a7c080"
+aqua = "#83c092"
+blue = "#7fbbb3"
+purple = "#d699b6"
+grey0 = "#7a8478"
+grey1 = "#859289"
+grey2 = "#9da9a0"
+statusline1 = "#a7c080"
+statusline2 = "#d3c6aa"
+statusline3 = "#e67e80"
+
 [palettes.catppuccin_latte]
+prompt_chevron = "#fe640b"
+prompt_vim = "#5c5f77"
+prompt_branch = "#8839ef"
+prompt_directory = "#7287fd"
+
 rosewater = "#dc8a78"
 flamingo = "#dd7878"
 pink = "#ea76cb"
@@ -49,6 +123,11 @@ mantle = "#e6e9ef"
 crust = "#dce0e8"
 
 [palettes.catppuccin_frappe]
+prompt_chevron = "#ef9f76"
+prompt_vim = "#b5bfe2"
+prompt_branch = "#ca9ee6"
+prompt_directory = "#babbf1"
+
 rosewater = "#f2d5cf"
 flamingo = "#eebebe"
 pink = "#f4b8e4"
@@ -77,6 +156,11 @@ mantle = "#292c3c"
 crust = "#232634"
 
 [palettes.catppuccin_macchiato]
+prompt_chevron = "#f5a97f"
+prompt_vim = "#b8c0e0"
+prompt_branch = "#c6a0f6"
+prompt_directory = "#b7bdf8"
+
 rosewater = "#f4dbd6"
 flamingo = "#f0c6c6"
 pink = "#f5bde6"
@@ -105,6 +189,11 @@ mantle = "#1e2030"
 crust = "#181926"
 
 [palettes.catppuccin_mocha]
+prompt_chevron = "#fab387"
+prompt_vim = "#bac2de"
+prompt_branch = "#cba6f7"
+prompt_directory = "#b4befe"
+
 rosewater = "#f5e0dc"
 flamingo = "#f2cdcd"
 pink = "#f5c2e7"
