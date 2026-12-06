@@ -7,20 +7,26 @@ palette = "everforest_dark_hard"
 
 # Starship modules
 [character]
-success_symbol = "[[󰄛](green) ❯](orange)"
-error_symbol = "[[󰄛](red) ❯](orange)"
-vimcmd_symbol = "[󰄛 ❮](grey2)" # For use with zsh-vi-mode
+success_symbol = "[[󰄛](green) ❯](prompt_chevron)"
+error_symbol = "[[󰄛](red) ❯](prompt_chevron)"
+vimcmd_symbol = "[󰄛 ❮](prompt_vim)" # For use with zsh-vi-mode
 
 [git_branch]
-style = "bold purple"
+style = "bold prompt_branch"
 
 [directory]
 truncation_length = 4
-style = "bold blue"
+style = "bold prompt_directory"
 
+# Every palette defines the prompt_* colors used above.
 # Palette definitions
 # https://github.com/sainnhe/everforest/blob/master/palette.md
 [palettes.everforest_dark_hard]
+prompt_chevron = "#e69875"
+prompt_vim = "#9da9a0"
+prompt_branch = "#d699b6"
+prompt_directory = "#7fbbb3"
+
 bg_dim = "#1e2326"
 bg0 = "#272e33"
 bg1 = "#2e383c"
@@ -50,6 +56,11 @@ statusline2 = "#d3c6aa"
 statusline3 = "#e67e80"
 
 [palettes.everforest_dark_medium]
+prompt_chevron = "#e69875"
+prompt_vim = "#9da9a0"
+prompt_branch = "#d699b6"
+prompt_directory = "#7fbbb3"
+
 bg_dim = "#232a2e"
 bg0 = "#2d353b"
 bg1 = "#343f44"
@@ -79,6 +90,11 @@ statusline2 = "#d3c6aa"
 statusline3 = "#e67e80"
 
 [palettes.catppuccin_latte]
+prompt_chevron = "#fe640b"
+prompt_vim = "#5c5f77"
+prompt_branch = "#8839ef"
+prompt_directory = "#7287fd"
+
 rosewater = "#dc8a78"
 flamingo = "#dd7878"
 pink = "#ea76cb"
@@ -107,6 +123,11 @@ mantle = "#e6e9ef"
 crust = "#dce0e8"
 
 [palettes.catppuccin_frappe]
+prompt_chevron = "#ef9f76"
+prompt_vim = "#b5bfe2"
+prompt_branch = "#ca9ee6"
+prompt_directory = "#babbf1"
+
 rosewater = "#f2d5cf"
 flamingo = "#eebebe"
 pink = "#f4b8e4"
@@ -135,6 +156,11 @@ mantle = "#292c3c"
 crust = "#232634"
 
 [palettes.catppuccin_macchiato]
+prompt_chevron = "#f5a97f"
+prompt_vim = "#b8c0e0"
+prompt_branch = "#c6a0f6"
+prompt_directory = "#b7bdf8"
+
 rosewater = "#f4dbd6"
 flamingo = "#f0c6c6"
 pink = "#f5bde6"
@@ -163,6 +189,11 @@ mantle = "#1e2030"
 crust = "#181926"
 
 [palettes.catppuccin_mocha]
+prompt_chevron = "#fab387"
+prompt_vim = "#bac2de"
+prompt_branch = "#cba6f7"
+prompt_directory = "#b4befe"
+
 rosewater = "#f5e0dc"
 flamingo = "#f2cdcd"
 pink = "#f5c2e7"
