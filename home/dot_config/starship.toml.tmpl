@@ -1,0 +1,26 @@
+{{- $theme := includeTemplate "theme/profile" . | fromJson -}}
+# Get editor completions based on the configuration schema
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# Sets user-defined palette
+# Palettes must be defined _after_ this line
+palette = "dotfiles"
+
+# Starship modules
+[character]
+success_symbol = "[[󰄛](green) ❯](prompt_chevron)"
+error_symbol = "[[󰄛](red) ❯](prompt_chevron)"
+vimcmd_symbol = "[󰄛 ❮](prompt_vim)" # For use with zsh-vi-mode
+
+[git_branch]
+style = "bold prompt_branch"
+
+[directory]
+truncation_length = 4
+style = "bold prompt_directory"
+
+[palettes.dotfiles]
+{{- range $role := list "green" "red" "prompt_branch" "prompt_chevron" "prompt_directory" "prompt_vim" }}
+{{- $token := index $theme.prompt $role | default $role }}
+{{ $role }} = "{{ template "theme/color" (list $theme.colors $token) }}"
+{{- end }}

@@ -1,0 +1,28 @@
+{{- $theme := includeTemplate "theme/profile" . | fromJson -}}
+{{- $terminal := get $theme "wezterm" | default $theme.ghostty -}}
+{{- if or (ne (len $terminal.ansi) 8) (ne (len $terminal.brights) 8) -}}
+  {{- fail "WezTerm requires eight ANSI colors and eight bright ANSI colors" -}}
+{{- end -}}
+[metadata]
+name = "dotfiles"
+
+[colors]
+background = "{{ template "theme/color" (list $theme.colors $terminal.background) }}"
+foreground = "{{ template "theme/color" (list $theme.colors $terminal.foreground) }}"
+cursor_bg = "{{ template "theme/color" (list $theme.colors $terminal.cursor) }}"
+cursor_border = "{{ template "theme/color" (list $theme.colors $terminal.cursor) }}"
+cursor_fg = "{{ template "theme/color" (list $theme.colors $terminal.cursorText) }}"
+{{- if hasKey $terminal "selection" }}
+selection_bg = "{{ template "theme/color" (list $theme.colors $terminal.selection) }}"
+selection_fg = "{{ template "theme/color" (list $theme.colors $terminal.selectionText) }}"
+{{- end }}
+ansi = [
+{{- range $terminal.ansi }}
+  "{{ template "theme/color" (list $theme.colors .) }}",
+{{- end }}
+]
+brights = [
+{{- range $terminal.brights }}
+  "{{ template "theme/color" (list $theme.colors .) }}",
+{{- end }}
+]

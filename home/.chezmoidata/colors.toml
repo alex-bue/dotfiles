@@ -1,0 +1,528 @@
+# Set the repo default here. A machine can override it with colorTheme in its chezmoi config.
+# Each profile defines colors once. The app tables map roles to those tokens.
+defaultColorTheme = "everforest"
+
+[colorThemes.everforest]
+editor = "everforest"
+editorContrast = "medium"
+
+# Everforest Hard and Medium from https://github.com/sainnhe/everforest/blob/master/palette.md
+# Terminal accents are preserved from the Ghostty and WezTerm bundled ports.
+[colorThemes.everforest.colors]
+hardBackground = "#1e2326"
+hardSurface = "#2e383c"
+hardRaised = "#374145"
+hardActive = "#414b50"
+hardSelection = "#495156"
+hardVisual = "#4c3743"
+mediumBackground = "#2d353b"
+mediumBorder = "#4f585e"
+mediumVisual = "#543a48"
+text = "#d3c6aa"
+muted = "#859289"
+lightGrey = "#9da9a0"
+grey = "#7a8478"
+brightGrey = "#a6b0a0"
+goghGrey = "#4b565c"
+goghBrightGrey = "#5c6a72"
+goghBrightWhite = "#dfddc8"
+white = "#f2efdf"
+brightWhite = "#fffbef"
+red = "#e67e80"
+green = "#a7c080"
+yellow = "#dbbc7f"
+blue = "#7fbbb3"
+purple = "#d699b6"
+aqua = "#83c092"
+orange = "#e69875"
+brightRed = "#f85552"
+brightGreen = "#8da101"
+brightYellow = "#dfa000"
+brightBlue = "#3a94c5"
+brightPurple = "#df69ba"
+brightAqua = "#35a77c"
+
+[colorThemes.everforest.prompt]
+green = "green"
+red = "red"
+prompt_chevron = "orange"
+prompt_vim = "lightGrey"
+prompt_branch = "purple"
+prompt_directory = "blue"
+
+[colorThemes.everforest.tmux]
+bg1 = "mediumBackground"
+border = "mediumBorder"
+fg = "text"
+muted = "muted"
+accent = "green"
+accent2 = "blue"
+warn = "yellow"
+err = "red"
+sel_bg = "mediumVisual"
+
+[colorThemes.everforest.herdr]
+active_row_bg = "hardActive"
+selection_bg = "hardSelection"
+surface0 = "hardSurface"
+surface1 = "hardRaised"
+surface_dim = "hardSurface"
+
+[colorThemes.everforest.ghostty]
+background = "hardBackground"
+foreground = "text"
+cursor = "orange"
+cursorText = "hardVisual"
+selection = "hardVisual"
+selectionText = "text"
+ansi = ["grey", "red", "green", "yellow", "blue", "purple", "aqua", "white"]
+brights = [
+  "brightGrey",
+  "brightRed",
+  "brightGreen",
+  "brightYellow",
+  "brightBlue",
+  "brightPurple",
+  "brightAqua",
+  "brightWhite",
+]
+
+[colorThemes.everforest.wezterm]
+background = "mediumBackground"
+foreground = "text"
+cursor = "text"
+cursorText = "mediumBackground"
+ansi = ["goghGrey", "red", "green", "yellow", "blue", "purple", "aqua", "text"]
+brights = [
+  "goghBrightGrey",
+  "brightRed",
+  "brightGreen",
+  "brightYellow",
+  "brightBlue",
+  "brightPurple",
+  "brightAqua",
+  "goghBrightWhite",
+]
+
+# Explicit Everforest variants use the matching terminal port and editor palette.
+[everforestTheme.prompt]
+green = "green"
+red = "red"
+prompt_chevron = "orange"
+prompt_vim = "lightGrey"
+prompt_branch = "purple"
+prompt_directory = "blue"
+
+[everforestTheme.tmux]
+bg1 = "background"
+border = "border"
+fg = "text"
+muted = "muted"
+accent = "green"
+accent2 = "blue"
+warn = "yellow"
+err = "red"
+sel_bg = "visual"
+
+[everforestTheme.herdr]
+active_row_bg = "active"
+selection_bg = "border"
+surface0 = "surface"
+surface1 = "raised"
+surface_dim = "surface"
+
+[everforestTheme.dark.colors]
+text = "#d3c6aa"
+muted = "#859289"
+lightGrey = "#9da9a0"
+red = "#e67e80"
+orange = "#e69875"
+yellow = "#dbbc7f"
+green = "#a7c080"
+aqua = "#83c092"
+blue = "#7fbbb3"
+purple = "#d699b6"
+ansi0 = "#7a8478"
+ansi7 = "#f2efdf"
+ansi8 = "#a6b0a0"
+ansi9 = "#f85552"
+ansi10 = "#8da101"
+ansi11 = "#dfa000"
+ansi12 = "#3a94c5"
+ansi13 = "#df69ba"
+ansi14 = "#35a77c"
+ansi15 = "#fffbef"
+
+[everforestTheme.dark.ghostty]
+background = "terminalBackground"
+foreground = "text"
+cursor = "orange"
+cursorText = "visual"
+selection = "visual"
+selectionText = "text"
+ansi = ["ansi0", "red", "green", "yellow", "blue", "purple", "aqua", "ansi7"]
+brights = [
+  "ansi8",
+  "ansi9",
+  "ansi10",
+  "ansi11",
+  "ansi12",
+  "ansi13",
+  "ansi14",
+  "ansi15",
+]
+
+[colorThemes.everforest-dark-hard]
+editor = "everforest"
+editorContrast = "hard"
+editorAppearance = "dark"
+family = "everforest"
+
+[colorThemes.everforest-dark-hard.colors]
+terminalBackground = "#1e2326"
+background = "#272e33"
+surface = "#2e383c"
+active = "#414b50"
+border = "#495156"
+visual = "#4c3743"
+raised = "#374145"
+
+[colorThemes.everforest-dark-medium]
+editor = "everforest"
+editorContrast = "medium"
+editorAppearance = "dark"
+family = "everforest"
+
+[colorThemes.everforest-dark-medium.colors]
+terminalBackground = "#232a2e"
+background = "#2d353b"
+surface = "#343f44"
+active = "#475258"
+border = "#4f585e"
+visual = "#543a48"
+raised = "#3d484d"
+
+[colorThemes.everforest-dark-soft]
+editor = "everforest"
+editorContrast = "soft"
+editorAppearance = "dark"
+family = "everforest"
+
+[colorThemes.everforest-dark-soft.colors]
+terminalBackground = "#293136"
+background = "#333c43"
+surface = "#3a464c"
+active = "#4d5960"
+border = "#555f66"
+visual = "#5c3f4f"
+raised = "#434f55"
+
+[everforestTheme.light.colors]
+text = "#5c6a72"
+muted = "#939f91"
+lightGrey = "#829181"
+red = "#f85552"
+orange = "#f57d26"
+yellow = "#dfa000"
+green = "#8da101"
+aqua = "#35a77c"
+blue = "#3a94c5"
+purple = "#df69ba"
+ansi0 = "#7a8478"
+ansi1 = "#e67e80"
+ansi15 = "#fffbef"
+
+[everforestTheme.light.ghostty]
+background = "terminalBackground"
+foreground = "text"
+cursor = "orange"
+cursorText = "visual"
+selection = "visual"
+selectionText = "text"
+
+[colorThemes.everforest-light-hard]
+editor = "everforest"
+editorContrast = "hard"
+editorAppearance = "light"
+family = "everforest"
+
+[colorThemes.everforest-light-hard.herdr]
+surface1 = "terminalBackground"
+
+[colorThemes.everforest-light-hard.ghostty]
+ansi = ["ansi0", "ansi1", "ansi2", "ansi3", "ansi4", "ansi5", "ansi6", "ansi7"]
+brights = [
+  "ansi8",
+  "red",
+  "green",
+  "ansi11",
+  "blue",
+  "purple",
+  "aqua",
+  "ansi15",
+]
+
+[colorThemes.everforest-light-hard.colors]
+terminalBackground = "#f2efdf"
+background = "#fffbef"
+surface = "#f8f5e4"
+active = "#edeada"
+border = "#e8e5d5"
+visual = "#f0f2d4"
+ansi2 = "#9ab373"
+ansi3 = "#ceaf72"
+ansi4 = "#7fbbb3"
+ansi5 = "#d699b6"
+ansi6 = "#83c092"
+ansi7 = "#b2af9f"
+ansi8 = "#a6b0a0"
+ansi11 = "#dfa000"
+
+[colorThemes.everforest-light-medium]
+editor = "everforest"
+editorContrast = "medium"
+editorAppearance = "light"
+family = "everforest"
+
+[colorThemes.everforest-light-medium.herdr]
+surface1 = "terminalBackground"
+
+[colorThemes.everforest-light-medium.ghostty]
+ansi = ["ansi0", "ansi1", "ansi2", "ansi3", "ansi4", "ansi5", "ansi6", "ansi7"]
+brights = [
+  "ansi8",
+  "red",
+  "green",
+  "ansi11",
+  "blue",
+  "purple",
+  "aqua",
+  "ansi15",
+]
+
+[colorThemes.everforest-light-medium.colors]
+terminalBackground = "#efebd4"
+background = "#fdf6e3"
+surface = "#f4f0d9"
+active = "#e6e2cc"
+border = "#e0dcc7"
+visual = "#eaedc8"
+ansi2 = "#9ab373"
+ansi3 = "#c1a266"
+ansi4 = "#7fbbb3"
+ansi5 = "#d699b6"
+ansi6 = "#83c092"
+ansi7 = "#b2af9f"
+ansi8 = "#a6b0a0"
+ansi11 = "#dfa000"
+
+[colorThemes.everforest-light-soft]
+editor = "everforest"
+editorContrast = "soft"
+editorAppearance = "light"
+family = "everforest"
+
+[colorThemes.everforest-light-soft.herdr]
+surface1 = "terminalBackground"
+
+[colorThemes.everforest-light-soft.ghostty]
+ansi = ["ansi0", "ansi1", "ansi2", "ansi3", "ansi4", "ansi5", "ansi6", "ansi7"]
+brights = [
+  "ansi8",
+  "red",
+  "green",
+  "ansi11",
+  "blue",
+  "purple",
+  "aqua",
+  "ansi15",
+]
+
+[colorThemes.everforest-light-soft.colors]
+terminalBackground = "#e5dfc5"
+background = "#f3ead3"
+surface = "#eae4ca"
+active = "#ddd8be"
+border = "#d8d3ba"
+visual = "#e1e4bd"
+ansi2 = "#8da666"
+ansi3 = "#c1a266"
+ansi4 = "#72aea6"
+ansi5 = "#c98ca9"
+ansi6 = "#76b385"
+ansi7 = "#a5a292"
+ansi8 = "#99a393"
+ansi11 = "#d29300"
+
+# Catppuccin flavors share the same app mappings.
+# https://github.com/catppuccin/catppuccin/blob/main/docs/style-guide.md
+# Terminal colors match the corresponding schemes bundled with Ghostty.
+[catppuccinTheme.prompt]
+green = "green"
+red = "red"
+prompt_chevron = "peach"
+prompt_vim = "subtext1"
+prompt_branch = "mauve"
+prompt_directory = "lavender"
+
+[catppuccinTheme.tmux]
+bg1 = "base"
+border = "surface2"
+fg = "text"
+muted = "subtext0"
+accent = "mauve"
+accent2 = "teal"
+warn = "yellow"
+err = "red"
+sel_bg = "surface1"
+
+[catppuccinTheme.herdr]
+active_row_bg = "surface1"
+selection_bg = "surface2"
+surface0 = "surface0"
+surface1 = "surface1"
+surface_dim = "base"
+
+[catppuccinTheme.ghostty]
+background = "base"
+foreground = "text"
+cursor = "rosewater"
+cursorText = "base"
+selection = "rosewater"
+selectionText = "base"
+ansi = [
+  "surface1",
+  "red",
+  "green",
+  "yellow",
+  "blue",
+  "pink",
+  "teal",
+  "subtext1",
+]
+brights = [
+  "surface2",
+  "brightRed",
+  "brightGreen",
+  "brightYellow",
+  "brightBlue",
+  "brightPink",
+  "brightTeal",
+  "subtext0",
+]
+
+[colorThemes.catppuccin-latte]
+editor = "catppuccin-latte"
+family = "catppuccin"
+
+[colorThemes.catppuccin-latte.colors]
+base = "#eff1f5"
+surface0 = "#ccd0da"
+surface1 = "#bcc0cc"
+surface2 = "#acb0be"
+text = "#4c4f69"
+subtext0 = "#6c6f85"
+subtext1 = "#5c5f77"
+red = "#d20f39"
+green = "#40a02b"
+yellow = "#df8e1d"
+blue = "#1e66f5"
+pink = "#ea76cb"
+teal = "#179299"
+mauve = "#8839ef"
+peach = "#fe640b"
+lavender = "#7287fd"
+rosewater = "#dc8a78"
+brightRed = "#e7103f"
+brightGreen = "#46b02f"
+brightYellow = "#e49931"
+brightBlue = "#3878f6"
+brightPink = "#ef95d7"
+brightTeal = "#19a1a8"
+
+[colorThemes.catppuccin-frappe]
+editor = "catppuccin-frappe"
+family = "catppuccin"
+
+[colorThemes.catppuccin-frappe.colors]
+base = "#303446"
+surface0 = "#414559"
+surface1 = "#51576d"
+surface2 = "#626880"
+text = "#c6d0f5"
+subtext0 = "#a5adce"
+subtext1 = "#b5bfe2"
+red = "#e78284"
+green = "#a6d189"
+yellow = "#e5c890"
+blue = "#8caaee"
+pink = "#f4b8e4"
+teal = "#81c8be"
+mauve = "#ca9ee6"
+peach = "#ef9f76"
+lavender = "#babbf1"
+rosewater = "#f2d5cf"
+brightRed = "#eda0a2"
+brightGreen = "#b9dba2"
+brightYellow = "#ecd7ae"
+brightBlue = "#adc2f3"
+brightPink = "#f38ed8"
+brightTeal = "#98d2ca"
+
+[colorThemes.catppuccin-macchiato]
+editor = "catppuccin-macchiato"
+family = "catppuccin"
+
+[colorThemes.catppuccin-macchiato.colors]
+base = "#24273a"
+surface0 = "#363a4f"
+surface1 = "#494d64"
+surface2 = "#5b6078"
+text = "#cad3f5"
+subtext0 = "#a5adcb"
+subtext1 = "#b8c0e0"
+red = "#ed8796"
+green = "#a6da95"
+yellow = "#eed49f"
+blue = "#8aadf4"
+pink = "#f5bde6"
+teal = "#8bd5ca"
+mauve = "#c6a0f6"
+peach = "#f5a97f"
+lavender = "#b7bdf8"
+rosewater = "#f4dbd6"
+brightRed = "#f2a7b2"
+brightGreen = "#bde3b0"
+brightYellow = "#f4e3c1"
+brightBlue = "#adc5f7"
+brightPink = "#f493da"
+brightTeal = "#a5ded6"
+
+[colorThemes.catppuccin-mocha]
+editor = "catppuccin-mocha"
+family = "catppuccin"
+
+[colorThemes.catppuccin-mocha.colors]
+base = "#1e1e2e"
+surface0 = "#313244"
+surface1 = "#45475a"
+surface2 = "#585b70"
+text = "#cdd6f4"
+subtext0 = "#a6adc8"
+subtext1 = "#bac2de"
+red = "#f38ba8"
+green = "#a6e3a1"
+yellow = "#f9e2af"
+blue = "#89b4fa"
+pink = "#f5c2e7"
+teal = "#94e2d5"
+mauve = "#cba6f7"
+peach = "#fab387"
+lavender = "#b4befe"
+rosewater = "#f5e0dc"
+brightRed = "#f7aec2"
+brightGreen = "#c2ecbf"
+brightYellow = "#fcd682"
+brightBlue = "#aeccfc"
+brightPink = "#f398da"
+brightTeal = "#b1eae1"

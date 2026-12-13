@@ -64,3 +64,5 @@ mise -C "$HOME" exec -- sh -ec '
     "$tool" --version >/dev/null
   done
 '
+
+sh tests/themes.sh
