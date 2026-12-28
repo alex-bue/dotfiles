@@ -1,5 +1,8 @@
 # Dotfiles
 
+Chezmoi manages personal settings and mise supplies CLI tools. See the
+[ownership decision](https://github.com/alex-bue/nix-config/blob/main/docs/environment-ownership.md) for machine and project boundaries.
+
 On a new machine with Git and curl:
 
 ```sh
