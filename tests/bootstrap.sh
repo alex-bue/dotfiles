@@ -13,6 +13,8 @@ if ! command -v chezmoi >/dev/null; then
   sh -c "$installer" -- -b "$HOME/.local/bin"
 fi
 
+sh tests/desktop.sh
+
 cm() { chezmoi --source="$PWD" "$@"; }
 
 # Unattended setup never guesses an identity on a fresh account.
