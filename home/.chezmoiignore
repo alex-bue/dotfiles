@@ -5,3 +5,13 @@
 {{- if ne .chezmoi.os "darwin" }}
 .config/aerospace
 {{- end }}
+
+{{- if not (and (eq .chezmoi.os "linux") (lookPath "niri")) }}
+.config/niri
+{{- end }}
+{{- if not (and (eq .chezmoi.os "linux") (lookPath "noctalia-shell")) }}
+.config/noctalia
+{{- end }}
+{{- if not (stat "/run/current-system/sw/share/nix-direnv/direnvrc") }}
+.config/direnv
+{{- end }}
