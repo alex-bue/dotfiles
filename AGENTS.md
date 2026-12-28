@@ -1,7 +1,7 @@
 # Personal environment
 
 Keep the terminal environment usable on macOS and Linux, including Ubuntu
-and WSL without Nix. See the [ownership decision](https://github.com/alex-bue/nix-config/blob/main/docs/environment-ownership.md).
+and WSL without Nix.
 
 - Check both repositories for existing owners before adding tools or files.
   Inspect templates, exclusions and active host imports. Keep one writer
@@ -12,7 +12,7 @@ and WSL without Nix. See the [ownership decision](https://github.com/alex-bue/ni
 - Use chezmoi for personal dotfiles and file-based GUI preferences. Keep
   secrets in a secret manager and generated state local.
 - Route GUI installs, services, fonts and privileged integration to nix-config
-  on managed hosts. Document bootstrap exceptions there. Keep bootstrap
+  on managed hosts. Keep bootstrap
   independent of Nix and avoid activating the other repository.
 - Explain changes spanning both repositories and validate them separately.
   Test bootstrap changes with `sh tests/bootstrap.sh` in a disposable
