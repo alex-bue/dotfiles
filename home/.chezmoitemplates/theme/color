@@ -1,0 +1,7 @@
+{{- $colors := index . 0 -}}
+{{- $token := index . 1 -}}
+{{- $color := index $colors $token | default "" -}}
+{{- if not (regexMatch "^#[0-9a-fA-F]{6}$" $color) -}}
+  {{- fail (printf "Theme token %q must be defined as #RRGGBB" $token) -}}
+{{- end -}}
+{{- $color -}}

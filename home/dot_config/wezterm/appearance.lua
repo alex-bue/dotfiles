@@ -4,7 +4,7 @@ local module = {}
 
 function module.apply_to_config(config)
 	-- Set colour scheme
-	config.color_scheme = "Everforest Dark (Gogh)"
+	config.color_scheme = "dotfiles"
 
 	-- Window
 	config.window_close_confirmation = "NeverPrompt"

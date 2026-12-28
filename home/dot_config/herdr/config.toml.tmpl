@@ -1,0 +1,18 @@
+{{- $theme := includeTemplate "theme/profile" . | fromJson -}}
+onboarding = false
+
+[theme]
+name = "terminal"
+
+[theme.custom]
+# These surfaces use explicit colors because the inherited ANSI palette
+# does not necessarily provide dark colors suitable for backgrounds.
+{{- range $role := list "active_row_bg" "selection_bg" "surface0" "surface1" "surface_dim" }}
+{{- $token := index $theme.herdr $role | default $role }}
+{{ $role }} = "{{ template "theme/color" (list $theme.colors $token) }}"
+{{- end }}
+
+[keys]
+prefix = "ctrl+space"
+navigate_workspace_up = "k"
+navigate_workspace_down = "j"

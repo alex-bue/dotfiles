@@ -1,0 +1,14 @@
+{{- $name := get . "colorTheme" | default .defaultColorTheme -}}
+{{- if eq $name "catppuccin" -}}
+  {{- $name = "catppuccin-mocha" -}}
+{{- end -}}
+{{- $profile := index .colorThemes $name -}}
+{{- if not $profile -}}
+  {{- fail (printf "Unknown colorTheme %q; available themes: %s" $name (keys .colorThemes | sortAlpha | join ", ")) -}}
+{{- end -}}
+{{- if eq (get $profile "family") "catppuccin" -}}
+  {{- $profile = merge (deepCopy $profile) .catppuccinTheme -}}
+{{- else if eq (get $profile "family") "everforest" -}}
+  {{- $profile = merge (deepCopy $profile) (index .everforestTheme $profile.editorAppearance) (omit .everforestTheme "dark" "light") -}}
+{{- end -}}
+{{- $profile | toJson -}}

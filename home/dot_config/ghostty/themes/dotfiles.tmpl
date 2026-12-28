@@ -1,0 +1,17 @@
+{{- $theme := includeTemplate "theme/profile" . | fromJson -}}
+{{- $terminal := $theme.ghostty -}}
+{{- if or (ne (len $terminal.ansi) 8) (ne (len $terminal.brights) 8) -}}
+  {{- fail "Ghostty requires eight ANSI colors and eight bright ANSI colors" -}}
+{{- end -}}
+background = {{ template "theme/color" (list $theme.colors $terminal.background) }}
+foreground = {{ template "theme/color" (list $theme.colors $terminal.foreground) }}
+cursor-color = {{ template "theme/color" (list $theme.colors $terminal.cursor) }}
+cursor-text = {{ template "theme/color" (list $theme.colors $terminal.cursorText) }}
+selection-background = {{ template "theme/color" (list $theme.colors $terminal.selection) }}
+selection-foreground = {{ template "theme/color" (list $theme.colors $terminal.selectionText) }}
+{{- range $index, $token := $terminal.ansi }}
+palette = {{ $index }}={{ template "theme/color" (list $theme.colors $token) }}
+{{- end }}
+{{- range $index, $token := $terminal.brights }}
+palette = {{ add 8 $index }}={{ template "theme/color" (list $theme.colors $token) }}
+{{- end }}

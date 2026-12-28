@@ -1,0 +1,5 @@
+{{- $theme := includeTemplate "theme/profile" . | fromJson -}}
+{{- range $role := list "accent" "accent2" "bg1" "border" "err" "fg" "muted" "sel_bg" "warn" }}
+{{- $token := index $theme.tmux $role | default $role }}
+set -g @{{ $role }} "{{ template "theme/color" (list $theme.colors $token) }}"
+{{- end }}

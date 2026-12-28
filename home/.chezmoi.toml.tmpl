@@ -9,3 +9,6 @@
 [data]
 gitName = {{ $name | quote }}
 gitEmail = {{ $email | quote }}
+{{- with get . "colorTheme" }}
+colorTheme = {{ . | quote }}
+{{- end }}
